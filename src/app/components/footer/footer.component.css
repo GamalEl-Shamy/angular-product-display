@@ -1,0 +1,72 @@
+footer .container img {
+  border-radius: 50%;
+  border: 5px white solid;
+  animation: rotate 3s infinite ease-in-out;
+}
+
+.image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@keyframes rotate {
+  0% {
+    transform: rotate(-10deg);
+  }
+  50% {
+    transform: rotate(10deg);
+  }
+  100% {
+    transform: rotate(-10deg);
+  }
+}
+
+footer .container img:hover {
+  transform: scale(2);
+}
+
+ul {
+  margin-block: 30px;
+}
+
+ul li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #fff;
+}
+
+ul li i {
+  font-size: 18px;
+  margin-right: 8px;
+}
+
+.social {
+  display: flex;
+  justify-content: space-around;
+}
+
+.social li {
+  border: 1px solid #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  padding: 5px;
+  transition: all 0.5s;
+}
+
+.social li a {
+  color: #fff;
+}
+
+.social li a i {
+  font-size: 16px;
+}
+
+.social li:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+}

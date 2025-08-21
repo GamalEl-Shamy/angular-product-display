@@ -1,0 +1,30 @@
+<section class="container">
+    <div class="row gy-5">
+
+        <div class="col-md-3" *ngFor="let product of products">
+            <div class="card p-2" style="width: 18rem;">
+                <div class="image">
+                    <img [src]="product.image" class="card-img-top" alt="...">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">{{product.title.split(' ').slice(0, 2).join(' ') }}</h5>
+                    <p class="card-text clamp-2">{{product.description.split(' ').slice(0, 15).join(' ')}}</p>
+                    <div class="info m-1 d-flex justify-content-between">
+                        <div class="">
+                            <span>price: {{product.price}} $</span>
+                        </div>
+                        <div>
+                            <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                            {{product.rating.rate}}
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-primary w-100 bbtn">
+                        <i class="fa-solid fa-basket-shopping me-2"></i>
+                        Buy now
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
